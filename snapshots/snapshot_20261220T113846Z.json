@@ -1,0 +1,2525 @@
+{
+  "timestamp": "20261220T113846Z",
+  "units": {
+    "621": {
+      "type": "unit",
+      "slug": "cf0cd9e6a4608110b002300437881e6e",
+      "permalink": "/floorplans/unit-cf0cd9e6a4608110b002300437881e6e/",
+      "id": 718169,
+      "id_value": "12095035",
+      "property_id": "35994",
+      "apartment_number": "621",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#621",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "C",
+      "building_display": "Building C",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "610 sq. ft.",
+      "square_feet": "610",
+      "rent_min": "2570.50",
+      "rent_max": "2570.50",
+      "price": "$2,570.50",
+      "price_display": "$2,570.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,570.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,320.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,571) Base Rent",
+        "date": "2026-12-08",
+        "priceLow": 2570.5,
+        "priceHigh": 2570.5,
+        "priceDisplay": "$2,570.50 /mo*",
+        "priceDisplayNoFees": "$2,499 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2499",
+          "low": "2570.50",
+          "low_with_movein_fees": "3320.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2499",
+          "high": "2570.50",
+          "high_with_movein_fees": "3320.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,499",
+          "display": "$2,570.50",
+          "display_low": "$2,570.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,320.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,570.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,320.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1796709600",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#621 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet",
+        "alt": "#621 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12095035",
+        "floor_id": "147429",
+        "floor_name": "6"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#621\" aria-labelledby=\"jd-fp-unit-info-718169\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-cf0cd9e6a4608110b002300437881e6e/\" data-unit=\"cf0cd9e6a4608110b002300437881e6e\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#621 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\" alt=\"#621 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718169\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#621</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,570.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,499 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,522) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2522,
+          "priceHigh": 2522,
+          "priceDisplay": "$2,522 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,499) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2499,
+          "priceHigh": 2499,
+          "priceDisplay": "$2,499 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#621 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#621 | 1 bed, 1 bath | 610 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992411/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992411/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "409": {
+      "type": "unit",
+      "slug": "150bc23455ed7e5518ae85b5d7811763",
+      "permalink": "/floorplans/unit-150bc23455ed7e5518ae85b5d7811763/",
+      "id": 718158,
+      "id_value": "12094826",
+      "property_id": "35994",
+      "apartment_number": "409",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#409",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>574 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A2",
+      "building_display": "Building A2",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "574 sq. ft.",
+      "square_feet": "574",
+      "rent_min": "2511.50",
+      "rent_max": "2511.50",
+      "price": "$2,511.50",
+      "price_display": "$2,511.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,511.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,261.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,512) Base Rent",
+        "date": "2026-12-09",
+        "priceLow": 2511.5,
+        "priceHigh": 2511.5,
+        "priceDisplay": "$2,511.50 /mo*",
+        "priceDisplayNoFees": "$2,440 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2440",
+          "low": "2511.50",
+          "low_with_movein_fees": "3261.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2440",
+          "high": "2511.50",
+          "high_with_movein_fees": "3261.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,440",
+          "display": "$2,511.50",
+          "display_low": "$2,511.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,261.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,511.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,261.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1796796000",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#409 - 1 bedroom floor plan layout with 1 bathroom and 574 square feet",
+        "alt": "#409 - 1 bedroom floor plan layout with 1 bathroom and 574 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094826",
+        "floor_id": "147427",
+        "floor_name": "4"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#409\" aria-labelledby=\"jd-fp-unit-info-718158\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-150bc23455ed7e5518ae85b5d7811763/\" data-unit=\"150bc23455ed7e5518ae85b5d7811763\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#409 - 1 bedroom floor plan layout with 1 bathroom and 574 square feet\" alt=\"#409 - 1 bedroom floor plan layout with 1 bathroom and 574 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718158\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#409</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>574 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,511.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,440 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,464) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2464,
+          "priceHigh": 2464,
+          "priceDisplay": "$2,464 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,440) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2440,
+          "priceHigh": 2440,
+          "priceDisplay": "$2,440 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#409 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#409 | 1 bed, 1 bath | 574 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992589/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992589/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "244": {
+      "type": "unit",
+      "slug": "ba613739217f265cc1ad42135710418e",
+      "permalink": "/floorplans/unit-ba613739217f265cc1ad42135710418e/",
+      "id": 718154,
+      "id_value": "12094774",
+      "property_id": "35994",
+      "apartment_number": "244",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#244",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>563 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A2",
+      "building_display": "Building A2",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "563 sq. ft.",
+      "square_feet": "563",
+      "rent_min": "2396.50",
+      "rent_max": "2396.50",
+      "price": "$2,396.50",
+      "price_display": "$2,396.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,396.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,146.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,397) Base Rent",
+        "date": "2026-12-10",
+        "priceLow": 2396.5,
+        "priceHigh": 2396.5,
+        "priceDisplay": "$2,396.50 /mo*",
+        "priceDisplayNoFees": "$2,325 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2325",
+          "low": "2396.50",
+          "low_with_movein_fees": "3146.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2325",
+          "high": "2396.50",
+          "high_with_movein_fees": "3146.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,325",
+          "display": "$2,396.50",
+          "display_low": "$2,396.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,146.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,396.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,146.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1796882400",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#244 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet",
+        "alt": "#244 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094774",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#244\" aria-labelledby=\"jd-fp-unit-info-718154\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-ba613739217f265cc1ad42135710418e/\" data-unit=\"ba613739217f265cc1ad42135710418e\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#244 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet\" alt=\"#244 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718154\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#244</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>563 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,396.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,325 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,348) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2348,
+          "priceHigh": 2348,
+          "priceDisplay": "$2,348 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,325) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2325,
+          "priceHigh": 2325,
+          "priceDisplay": "$2,325 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#244 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#244 | 1 bed, 1 bath | 563 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992537/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992537/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "465": {
+      "type": "unit",
+      "slug": "e5af5f879716f1ce6206b0241e3e29be",
+      "permalink": "/floorplans/unit-e5af5f879716f1ce6206b0241e3e29be/",
+      "id": 718150,
+      "id_value": "12094700",
+      "property_id": "35994",
+      "apartment_number": "465",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#465",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>576 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A1",
+      "building_display": "Building A1",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "576 sq. ft.",
+      "square_feet": "576",
+      "rent_min": "2470.50",
+      "rent_max": "2470.50",
+      "price": "$2,470.50",
+      "price_display": "$2,470.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,470.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,220.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,471) Base Rent",
+        "date": "2026-12-15",
+        "priceLow": 2470.5,
+        "priceHigh": 2470.5,
+        "priceDisplay": "$2,470.50 /mo*",
+        "priceDisplayNoFees": "$2,399 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2399",
+          "low": "2470.50",
+          "low_with_movein_fees": "3220.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2399",
+          "high": "2470.50",
+          "high_with_movein_fees": "3220.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,399",
+          "display": "$2,470.50",
+          "display_low": "$2,470.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,220.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,470.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,220.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1797314400",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#465 - 1 bedroom floor plan layout with 1 bathroom and 576 square feet",
+        "alt": "#465 - 1 bedroom floor plan layout with 1 bathroom and 576 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094700",
+        "floor_id": "147427",
+        "floor_name": "4"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#465\" aria-labelledby=\"jd-fp-unit-info-718150\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-e5af5f879716f1ce6206b0241e3e29be/\" data-unit=\"e5af5f879716f1ce6206b0241e3e29be\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#465 - 1 bedroom floor plan layout with 1 bathroom and 576 square feet\" alt=\"#465 - 1 bedroom floor plan layout with 1 bathroom and 576 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718150\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#465</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>576 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,470.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,399 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,422) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2422,
+          "priceHigh": 2422,
+          "priceDisplay": "$2,422 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,399) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2399,
+          "priceHigh": 2399,
+          "priceDisplay": "$2,399 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#465 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#465 | 1 bed, 1 bath | 576 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992462/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992462/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "225": {
+      "type": "unit",
+      "slug": "4986894d533eaa54e1ef43438bff06f2",
+      "permalink": "/floorplans/unit-4986894d533eaa54e1ef43438bff06f2/",
+      "id": 718166,
+      "id_value": "12094965",
+      "property_id": "35994",
+      "apartment_number": "225",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#225",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "C",
+      "building_display": "Building C",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "610 sq. ft.",
+      "square_feet": "610",
+      "rent_min": "2334.50",
+      "rent_max": "2334.50",
+      "price": "$2,334.50",
+      "price_display": "$2,334.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,334.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,084.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,335) Base Rent",
+        "date": "2026-12-15",
+        "priceLow": 2334.5,
+        "priceHigh": 2334.5,
+        "priceDisplay": "$2,334.50 /mo*",
+        "priceDisplayNoFees": "$2,263 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2263",
+          "low": "2334.50",
+          "low_with_movein_fees": "3084.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2263",
+          "high": "2334.50",
+          "high_with_movein_fees": "3084.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,263",
+          "display": "$2,334.50",
+          "display_low": "$2,334.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,084.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,334.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,084.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1797314400",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#225 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet",
+        "alt": "#225 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094965",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#225\" aria-labelledby=\"jd-fp-unit-info-718166\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-4986894d533eaa54e1ef43438bff06f2/\" data-unit=\"4986894d533eaa54e1ef43438bff06f2\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#225 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\" alt=\"#225 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718166\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#225</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,334.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,263 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,284) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2284,
+          "priceHigh": 2284,
+          "priceDisplay": "$2,284 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,263) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2263,
+          "priceHigh": 2263,
+          "priceDisplay": "$2,263 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#225 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#225 | 1 bed, 1 bath | 610 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992341/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992341/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "205": {
+      "type": "unit",
+      "slug": "5002f693e8c1c5e4931ceaf51325e20d",
+      "permalink": "/floorplans/unit-5002f693e8c1c5e4931ceaf51325e20d/",
+      "id": 718165,
+      "id_value": "12094952",
+      "property_id": "35994",
+      "apartment_number": "205",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#205",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "C",
+      "building_display": "Building C",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "610 sq. ft.",
+      "square_feet": "610",
+      "rent_min": "2396.50",
+      "rent_max": "2396.50",
+      "price": "$2,396.50",
+      "price_display": "$2,396.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,396.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,146.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,397) Base Rent",
+        "date": "2026-12-19",
+        "priceLow": 2396.5,
+        "priceHigh": 2396.5,
+        "priceDisplay": "$2,396.50 /mo*",
+        "priceDisplayNoFees": "$2,325 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2325",
+          "low": "2396.50",
+          "low_with_movein_fees": "3146.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2325",
+          "high": "2396.50",
+          "high_with_movein_fees": "3146.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,325",
+          "display": "$2,396.50",
+          "display_low": "$2,396.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,146.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,396.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,146.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1797660000",
+      "available_display": "Available Now",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#205 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet",
+        "alt": "#205 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094952",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#205\" aria-labelledby=\"jd-fp-unit-info-718165\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-5002f693e8c1c5e4931ceaf51325e20d/\" data-unit=\"5002f693e8c1c5e4931ceaf51325e20d\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#205 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\" alt=\"#205 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718165\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#205</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Now</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,396.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,325 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,348) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2348,
+          "priceHigh": 2348,
+          "priceDisplay": "$2,348 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,325) Base Rent",
+          "date": "2026-12-20",
+          "endDate": null,
+          "priceLow": 2325,
+          "priceHigh": 2325,
+          "priceDisplay": "$2,325 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/20/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#205 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#205 | 1 bed, 1 bath | 610 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992328/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992328/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-20",
+        "end_date": "2027-01-19",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "467": {
+      "type": "unit",
+      "slug": "3275b5230a3c4a7ecc59be802d2369f1",
+      "permalink": "/floorplans/unit-3275b5230a3c4a7ecc59be802d2369f1/",
+      "id": 718151,
+      "id_value": "12094702",
+      "property_id": "35994",
+      "apartment_number": "467",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#467",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A1",
+      "building_display": "Building A1",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "577 sq. ft.",
+      "square_feet": "577",
+      "rent_min": "2496.50",
+      "rent_max": "2496.50",
+      "price": "$2,496.50",
+      "price_display": "$2,496.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,496.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,246.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,497) Base Rent",
+        "date": "2026-12-22",
+        "priceLow": 2496.5,
+        "priceHigh": 2496.5,
+        "priceDisplay": "$2,496.50 /mo*",
+        "priceDisplayNoFees": "$2,425 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2425",
+          "low": "2496.50",
+          "low_with_movein_fees": "3246.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2425",
+          "high": "2496.50",
+          "high_with_movein_fees": "3246.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,425",
+          "display": "$2,496.50",
+          "display_low": "$2,496.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,246.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,496.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,246.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1797919200",
+      "available_display": "Available Dec 22",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#467 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet",
+        "alt": "#467 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094702",
+        "floor_id": "147427",
+        "floor_name": "4"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#467\" aria-labelledby=\"jd-fp-unit-info-718151\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-3275b5230a3c4a7ecc59be802d2369f1/\" data-unit=\"3275b5230a3c4a7ecc59be802d2369f1\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#467 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\" alt=\"#467 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718151\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#467</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Dec 22</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,496.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,425 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,448) Base Rent",
+          "date": "2026-12-22",
+          "endDate": null,
+          "priceLow": 2448,
+          "priceHigh": 2448,
+          "priceDisplay": "$2,448 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/22/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,425) Base Rent",
+          "date": "2026-12-22",
+          "endDate": null,
+          "priceLow": 2425,
+          "priceHigh": 2425,
+          "priceDisplay": "$2,425 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/22/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#467 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#467 | 1 bed, 1 bath | 577 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992464/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992464/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-22",
+        "end_date": "2027-01-21",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "224": {
+      "type": "unit",
+      "slug": "a153d2c2a28bc8b9c389ddfd0ac7c54e",
+      "permalink": "/floorplans/unit-a153d2c2a28bc8b9c389ddfd0ac7c54e/",
+      "id": 718153,
+      "id_value": "12094757",
+      "property_id": "35994",
+      "apartment_number": "224",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#224",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>563 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A2",
+      "building_display": "Building A2",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "563 sq. ft.",
+      "square_feet": "563",
+      "rent_min": "2396.50",
+      "rent_max": "2396.50",
+      "price": "$2,396.50",
+      "price_display": "$2,396.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,396.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,146.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,397) Base Rent",
+        "date": "2026-12-29",
+        "priceLow": 2396.5,
+        "priceHigh": 2396.5,
+        "priceDisplay": "$2,396.50 /mo*",
+        "priceDisplayNoFees": "$2,325 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2325",
+          "low": "2396.50",
+          "low_with_movein_fees": "3146.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2325",
+          "high": "2396.50",
+          "high_with_movein_fees": "3146.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,325",
+          "display": "$2,396.50",
+          "display_low": "$2,396.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,146.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,396.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,146.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1798524000",
+      "available_display": "Available Dec 29",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#224 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet",
+        "alt": "#224 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094757",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#224\" aria-labelledby=\"jd-fp-unit-info-718153\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-a153d2c2a28bc8b9c389ddfd0ac7c54e/\" data-unit=\"a153d2c2a28bc8b9c389ddfd0ac7c54e\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#224 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet\" alt=\"#224 - 1 bedroom floor plan layout with 1 bathroom and 563 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718153\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#224</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Dec 29</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>563 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,396.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,325 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,348) Base Rent",
+          "date": "2026-12-29",
+          "endDate": null,
+          "priceLow": 2348,
+          "priceHigh": 2348,
+          "priceDisplay": "$2,348 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/29/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,325) Base Rent",
+          "date": "2026-12-29",
+          "endDate": null,
+          "priceLow": 2325,
+          "priceHigh": 2325,
+          "priceDisplay": "$2,325 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/29/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#224 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#224 | 1 bed, 1 bath | 563 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992520/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992520/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-29",
+        "end_date": "2027-01-28",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "521": {
+      "type": "unit",
+      "slug": "0e6c6bc12f85e234410af198fb032b38",
+      "permalink": "/floorplans/unit-0e6c6bc12f85e234410af198fb032b38/",
+      "id": 718167,
+      "id_value": "12095017",
+      "property_id": "35994",
+      "apartment_number": "521",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#521",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "C",
+      "building_display": "Building C",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "610 sq. ft.",
+      "square_feet": "610",
+      "rent_min": "2526.50",
+      "rent_max": "2526.50",
+      "price": "$2,526.50",
+      "price_display": "$2,526.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,526.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,276.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,527) Base Rent",
+        "date": "2026-12-29",
+        "priceLow": 2526.5,
+        "priceHigh": 2526.5,
+        "priceDisplay": "$2,526.50 /mo*",
+        "priceDisplayNoFees": "$2,455 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2455",
+          "low": "2526.50",
+          "low_with_movein_fees": "3276.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2455",
+          "high": "2526.50",
+          "high_with_movein_fees": "3276.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,455",
+          "display": "$2,526.50",
+          "display_low": "$2,526.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,276.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,526.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,276.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1798524000",
+      "available_display": "Available Dec 29",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#521 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet",
+        "alt": "#521 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12095017",
+        "floor_id": "147428",
+        "floor_name": "5"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#521\" aria-labelledby=\"jd-fp-unit-info-718167\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-0e6c6bc12f85e234410af198fb032b38/\" data-unit=\"0e6c6bc12f85e234410af198fb032b38\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#521 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\" alt=\"#521 - 1 bedroom floor plan layout with 1 bathroom and 610 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718167\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#521</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Dec 29</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>610 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,526.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,455 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,478) Base Rent",
+          "date": "2026-12-29",
+          "endDate": null,
+          "priceLow": 2478,
+          "priceHigh": 2478,
+          "priceDisplay": "$2,478 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "12/29/2026",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,455) Base Rent",
+          "date": "2026-12-29",
+          "endDate": null,
+          "priceLow": 2455,
+          "priceHigh": 2455,
+          "priceDisplay": "$2,455 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "12/29/2026",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#521 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#521 | 1 bed, 1 bath | 610 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992393/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992393/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2026-12-29",
+        "end_date": "2027-01-28",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "256": {
+      "type": "unit",
+      "slug": "919a4900f9734faeaf8c2dbc8dee775c",
+      "permalink": "/floorplans/unit-919a4900f9734faeaf8c2dbc8dee775c/",
+      "id": 718147,
+      "id_value": "12094655",
+      "property_id": "35994",
+      "apartment_number": "256",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#256",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A1",
+      "building_display": "Building A1",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "577 sq. ft.",
+      "square_feet": "577",
+      "rent_min": "2452.50",
+      "rent_max": "2452.50",
+      "price": "$2,452.50",
+      "price_display": "$2,452.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,452.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,202.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,453) Base Rent",
+        "date": "2027-01-19",
+        "priceLow": 2452.5,
+        "priceHigh": 2452.5,
+        "priceDisplay": "$2,452.50 /mo*",
+        "priceDisplayNoFees": "$2,381 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2381",
+          "low": "2452.50",
+          "low_with_movein_fees": "3202.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2381",
+          "high": "2452.50",
+          "high_with_movein_fees": "3202.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,381",
+          "display": "$2,452.50",
+          "display_low": "$2,452.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,202.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,452.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,202.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1800338400",
+      "available_display": "Available Jan 19",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#256 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet",
+        "alt": "#256 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094655",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#256\" aria-labelledby=\"jd-fp-unit-info-718147\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-919a4900f9734faeaf8c2dbc8dee775c/\" data-unit=\"919a4900f9734faeaf8c2dbc8dee775c\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#256 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\" alt=\"#256 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718147\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#256</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Jan 19</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,452.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,381 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,381) Base Rent",
+          "date": "2027-01-19",
+          "endDate": null,
+          "priceLow": 2381,
+          "priceHigh": 2381,
+          "priceDisplay": "$2,381 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "01/19/2027",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,381) Base Rent",
+          "date": "2027-01-19",
+          "endDate": null,
+          "priceLow": 2381,
+          "priceHigh": 2381,
+          "priceDisplay": "$2,381 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "01/19/2027",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#256 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#256 | 1 bed, 1 bath | 577 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992418/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992418/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2027-01-19",
+        "end_date": "2027-02-18",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "267": {
+      "type": "unit",
+      "slug": "5312f872bf63b041c624da3586035f14",
+      "permalink": "/floorplans/unit-5312f872bf63b041c624da3586035f14/",
+      "id": 718148,
+      "id_value": "12094663",
+      "property_id": "35994",
+      "apartment_number": "267",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#267",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A1",
+      "building_display": "Building A1",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "577 sq. ft.",
+      "square_feet": "577",
+      "rent_min": "2470.50",
+      "rent_max": "2470.50",
+      "price": "$2,470.50",
+      "price_display": "$2,470.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,470.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,220.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,471) Base Rent",
+        "date": "2027-01-23",
+        "priceLow": 2470.5,
+        "priceHigh": 2470.5,
+        "priceDisplay": "$2,470.50 /mo*",
+        "priceDisplayNoFees": "$2,399 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2399",
+          "low": "2470.50",
+          "low_with_movein_fees": "3220.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2399",
+          "high": "2470.50",
+          "high_with_movein_fees": "3220.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,399",
+          "display": "$2,470.50",
+          "display_low": "$2,470.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,220.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,470.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,220.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1800684000",
+      "available_display": "Available Jan 23",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#267 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet",
+        "alt": "#267 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094663",
+        "floor_id": "147425",
+        "floor_name": "2"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#267\" aria-labelledby=\"jd-fp-unit-info-718148\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-5312f872bf63b041c624da3586035f14/\" data-unit=\"5312f872bf63b041c624da3586035f14\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#267 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\" alt=\"#267 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718148\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#267</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Jan 23</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,470.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,399 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,399) Base Rent",
+          "date": "2027-01-23",
+          "endDate": null,
+          "priceLow": 2399,
+          "priceHigh": 2399,
+          "priceDisplay": "$2,399 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "01/23/2027",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,399) Base Rent",
+          "date": "2027-01-23",
+          "endDate": null,
+          "priceLow": 2399,
+          "priceHigh": 2399,
+          "priceDisplay": "$2,399 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "01/23/2027",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#267 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#267 | 1 bed, 1 bath | 577 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992426/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992426/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2027-01-23",
+        "end_date": "2027-02-22",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    },
+    "454": {
+      "type": "unit",
+      "slug": "37e42f58380a3a505af99884d31e6f7d",
+      "permalink": "/floorplans/unit-37e42f58380a3a505af99884d31e6f7d/",
+      "id": 718149,
+      "id_value": "12094692",
+      "property_id": "35994",
+      "apartment_number": "454",
+      "availability_count": 11,
+      "floorplan_id": 45,
+      "floorplan_title": "Jr. 1 Bedroom B",
+      "title": "#454",
+      "info_text": "<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>",
+      "bedrooms": "1",
+      "bathrooms": "1",
+      "addition": null,
+      "misc": null,
+      "building": "A1",
+      "building_display": "Building A1",
+      "bedrooms_display": "1 bed",
+      "bathrooms_display": "1 bath",
+      "square_feet_display": "577 sq. ft.",
+      "square_feet": "577",
+      "rent_min": "2496.50",
+      "rent_max": "2496.50",
+      "price": "$2,496.50",
+      "price_display": "$2,496.50 /mo*",
+      "price_itemized": {
+        "items": [
+          {
+            "label": "Total Monthly Leasing Price*",
+            "display_size": "large",
+            "tooltip": "",
+            "value": "$2,496.50"
+          },
+          {
+            "label": "Est. Application Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+            "value": "$310"
+          },
+          {
+            "label": "Est. Move-In Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+            "value": "$3,246.50"
+          },
+          {
+            "label": "Est. Move-Out Cost",
+            "display_size": "default",
+            "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+            "value": "$15"
+          }
+        ]
+      },
+      "price_term_origin": "15",
+      "price_entity": {
+        "origin": "unit",
+        "term": "15",
+        "termDisplay": "15 months",
+        "termOptionDisplay": "15 Months ($2,497) Base Rent",
+        "date": "2027-02-06",
+        "priceLow": 2496.5,
+        "priceHigh": 2496.5,
+        "priceDisplay": "$2,496.50 /mo*",
+        "priceDisplayNoFees": "$2,425 Base Rent",
+        "pricingReflectFees": true,
+        "best": null,
+        "adjusted": {
+          "low_no_fees": "2425",
+          "low": "2496.50",
+          "low_with_movein_fees": "3246.50",
+          "low_moveout_fees": "15",
+          "low_application_fees": "310",
+          "high_no_fees": "2425",
+          "high": "2496.50",
+          "high_with_movein_fees": "3246.50",
+          "high_moveout_fees": "15",
+          "high_application_fees": "310",
+          "display_no_fees": "$2,425",
+          "display": "$2,496.50",
+          "display_low": "$2,496.50",
+          "display_high": "",
+          "display_with_movein_fees": "$3,246.50",
+          "display_moveout_fees": "$15",
+          "display_application_fees": "$310",
+          "fees_prorated": false,
+          "base_rent_prorated": false,
+          "term_matching_price": "15"
+        },
+        "displayDate": "",
+        "itemized": {
+          "items": [
+            {
+              "label": "Total Monthly Leasing Price*",
+              "display_size": "large",
+              "tooltip": "",
+              "value": "$2,496.50"
+            },
+            {
+              "label": "Est. Application Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Application Costs include one-time charges due at the time of application unless specified otherwise in the application agreement.",
+              "value": "$310"
+            },
+            {
+              "label": "Est. Move-In Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-In Costs include the Total Monthly Leasing Price and one-time charges due at the time of move-in unless specified otherwise in the application or lease agreement.",
+              "value": "$3,246.50"
+            },
+            {
+              "label": "Est. Move-Out Cost",
+              "display_size": "default",
+              "tooltip": "Estimated Move-Out Costs include one-time charges due at the time of move-out. Base rent, recurring monthly fees, optional services, variable or usage-based charges, and other required fees are not included.",
+              "value": "$15"
+            }
+          ]
+        },
+        "termId": null
+      },
+      "available_date": "1801893600",
+      "available_display": "Available Feb 06",
+      "arbitrary_filter_links": [
+        4
+      ],
+      "thumbnail": {
+        "src": "https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg",
+        "title": "#454 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet",
+        "alt": "#454 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet"
+      },
+      "engrain_data": {
+        "embed_url": "https://sightmap.com/embed/n9w6344zw71?enable_api=1&origin=https://maccommons.com&disable_structured_data=1&disable_tracking=1",
+        "asset_id": "35994",
+        "unit_id": "12094692",
+        "floor_id": "147427",
+        "floor_name": "4"
+      },
+      "card_html": "<a data-jd-fp-selector=\"unit-card\" title=\"#454\" aria-labelledby=\"jd-fp-unit-info-718149\" aria-haspopup=\"dialog\" href=\"/floorplans/unit-37e42f58380a3a505af99884d31e6f7d/\" data-unit=\"37e42f58380a3a505af99884d31e6f7d\" class=\"jd-fp-unit-card jd-fp-unit-card--row  jd-fp-unit-card--style-default\">\n\t\t<div class=\"jd-fp-unit-card__container\">\n\t\t\t<div class=\"jd-fp-unit-card__col jd-fp-unit-card__col--image\">\n\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-tour-icon jd-fp-tour-icon--float\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path d=\"M6.106 3.679c-1.365 0-2.145.877-2.193.975-.293.292-.244.73.048 1.023a.707.707 0 0 0 1.024-.048s.439-.44 1.121-.44c.537 0 .78.196.78.586 0 .487-.536.585-.73.585H5.91c-.39 0-.73.341-.73.731s.34.731.73.731c.439 0 1.219.147 1.219.585 0 .537-.585.585-.926.585-.78 0-1.219-.438-1.219-.438-.244-.293-.731-.293-1.024-.05-.292.244-.34.732-.097 1.025.097.097.877.975 2.34.975 1.414 0 2.389-.83 2.389-2.048 0-.585-.244-1.072-.683-1.462.244-.342.439-.732.439-1.22 0-1.267-.926-2.095-2.243-2.095ZM17.855 3.679a2.414 2.414 0 0 0-2.438 2.437v1.95c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438v-1.95a2.414 2.414 0 0 0-2.437-2.437Zm.975 4.387c0 .536-.439.975-.975.975s-.975-.439-.975-.975v-1.95c0-.536.439-.975.975-.975s.975.439.975.975v1.95ZM12.005 5.629h-.146c.487-.439 1.023-.488 1.121-.488.39 0 .731-.341.682-.78.05-.39-.292-.682-.73-.682-1.17.049-3.365 1.023-3.365 4.241v.146c0 1.365 1.073 2.438 2.438 2.438s2.437-1.073 2.437-2.438S13.37 5.63 12.005 5.63Zm0 3.412c-.536 0-.975-.439-.975-.975s.439-.975.975-.975.975.439.975.975-.439.975-.975.975ZM11.981 14.603a1.04 1.04 0 0 0-.715-.317.998.998 0 0 0-.985.986c0 .252.115.513.318.716l.492.491c-6.272-.143-9.12-1.708-9.12-2.187 0-.203.867-.981 3.523-1.566l.014-.487a15.23 15.23 0 0 1-2.263-.818l-.096-.044-.098.037C1.084 12.152 0 13.174 0 14.292c0 1.988 3.44 4.014 11.108 4.16l-.558.558a.958.958 0 0 0 0 1.384.974.974 0 0 0 .69.295.975.975 0 0 0 .693-.295l2.203-2.204a.955.955 0 0 0 .002-1.38l-2.157-2.207ZM20.95 11.414l-.108-.04-.1.054c-.6.323-1.357.612-2.25.86l.013.487c2.656.585 3.524 1.363 3.524 1.563-.023.186-1.028 1.255-5.263 1.86a1.01 1.01 0 0 0-.854 1.112 1.016 1.016 0 0 0 1.12.853C21.655 17.452 24 16.15 24 14.293c0-1.119-1.084-2.14-3.05-2.879Z\"/></svg>                    </span>\n\t\t\t\t\t\t\t\t<div class=\"jd-fp-unit-card__image \">\n\t\t\t\t\t<img src=\"https://maccommons.com/assets/images/jr__1_bedroom_b_single1.svg\" title=\"#454 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\" alt=\"#454 - 1 bedroom floor plan layout with 1 bathroom and 577 square feet\"/>\n\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-unit-card__floorplan-title\">\n\t\t\t\t\t\t<span>Jr. 1 Bedroom B</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t\t\t</div>\n\t\t\t<div id=\"jd-fp-unit-info-718149\" class=\"jd-fp-unit-card__col jd-fp-unit-card__col--details\">\n\t\t\t\t<span class=\"jd-fp-sr-only\">View unit</span>\n\t\t\t\t<div class=\"jd-fp-card-info jd-fp-card-info--y-adaptive jd-fp-card-info--small-text\">\n\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t<div class=\"jd-fp-unit-card__divergence-tag jd-fp-card-info__text\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__badge\">Outside price filter range</span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__text jd-fp-card-info__text--align-baseline jd-fp-card-info__text--space-between\">\n\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__title jd-fp-card-info__title--large\">#454</span>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info__text--brand \">Available Feb 06</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t<div class=\"jd-fp-card-info__group\">\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__text\">\n\t\t\t\t\t\t\t\t\t<span>1 bed</span><span>1 bath</span><span>577 sq. ft.</span>\t\t\t\t\t\t\t\t</p>\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t<p class=\"jd-fp-sr-only\">Floor Plan layout: Jr. 1 Bedroom B</p>\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<p class=\"jd-fp-card-info__spacer\"><span></span></p>\n\t\t\t\t\t\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t<div class=\"jd-fp-card-info__group jd-fp-card-info__group--gap-small\">\n                            <span class=\"jd-fp-card-info__text jd-fp-card-info__text--stack\">\n                                <span data-jd-fp-adp=\"display\" class=\"jd-fp-strong-text\">$2,496.50 /mo*</span>\n                                \t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base jd-fp-xsmall-text-size\">\n                                        \t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--term\" data-jd-fp-adp=\"term\">15 months</span>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t<span class=\"jd-fp-card-info-term-and-base--base\" data-jd-fp-adp=\"base_display\">$2,425 Base Rent</span>\n\t\t\t\t\t\t\t\t\t\t                                    </span>\n\t\t\t\t\t\t\t\t                            </span>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t</div>\n\t\t\t</div>\n\t\t</div>\n\t</a>",
+      "specials": [],
+      "amenities": [],
+      "tours": [],
+      "lease_terms": [
+        {
+          "origin": "lease_term",
+          "term": "13",
+          "termDisplay": "13 months",
+          "termOptionDisplay": "13 Months ($2,425) Base Rent",
+          "date": "2027-02-06",
+          "endDate": null,
+          "priceLow": 2425,
+          "priceHigh": 2425,
+          "priceDisplay": "$2,425 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": true,
+          "adjusted": [],
+          "displayDate": "02/06/2027",
+          "itemized": [],
+          "termId": null
+        },
+        {
+          "origin": "lease_term",
+          "term": "15",
+          "termDisplay": "15 months",
+          "termOptionDisplay": "15 Months ($2,425) Base Rent",
+          "date": "2027-02-06",
+          "endDate": null,
+          "priceLow": 2425,
+          "priceHigh": 2425,
+          "priceDisplay": "$2,425 /mo*",
+          "priceDisplayNoFees": "",
+          "pricingReflectFees": true,
+          "best": false,
+          "adjusted": [],
+          "displayDate": "02/06/2027",
+          "itemized": [],
+          "termId": null
+        }
+      ],
+      "seo_title": "#454 | Luxury Apartments Floor Plans in Oakland, CA | MacArthur Commons",
+      "seo_description": "#454 | 1 bed, 1 bath | 577 sq. ft. | Explore studio, 1 & 2 bedroom apartments for rent in Oakland, CA at MacArthur Commons with modern floor plans, pet-friendly homes, and premium amenities.",
+      "visible_data_points": [
+        "bed_bath",
+        "square_feet",
+        "pricing",
+        "pricing_base",
+        "lease_term_floorplan",
+        "available_date",
+        "building",
+        "floor",
+        "square_feet_unit",
+        "lease_term_unit",
+        "floorplan_unit_card_tooltip"
+      ],
+      "lease_link_data": {
+        "lease_link_raw": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992454/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "lease_link": "https://macarthurcommons.prospectportal.com/Apartments/module/application_authentication/property[id]/1239361/show_in_popup/false/kill_session/1/property_unit[id]/4992454/property_floorplan[id]/1147433/from_check_availability/1/term_month/{term}/?lease_start_date={date}&switch_cls[id]=101759",
+        "start_date": "2027-02-06",
+        "end_date": "2027-03-08",
+        "date_format": "m/d/yyyy",
+        "skip_step_exclusions": {
+          "start_date_offset": false,
+          "excluded_days_of_week": [],
+          "excluded_dates": []
+        },
+        "lease_link_override": null
+      },
+      "scraped_at": "20261220T113846Z"
+    }
+  }
+}
